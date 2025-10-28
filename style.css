@@ -1,0 +1,197 @@
+.main {
+  text-align: center;
+  letter-spacing: 5px;
+  word-spacing: 3px;
+  text-decoration: double;
+  text-transform: uppercase;
+  font-style: italic;
+}
+
+
+.quote1 {
+
+  width: 600px;
+  text-align: center;
+  /* border: 10px double black; */
+  /* box-shadow: 0 0 10px rgb(37, 37, 36);  */
+
+  /* background: radial-gradient(closest-side, #fdfbf6, #b8bbb6); */
+  margin: 20px 0;
+  /* space between the two quotes */
+
+
+
+
+
+}
+
+.quote1 h1 {
+  text-transform: uppercase;
+  font-family: Lucida Calligraphy;
+  letter-spacing: 3px;
+  word-spacing: 4px;
+  font-weight: 900;
+}
+
+body {
+
+  width: 100%;
+  line-height: 2rem;
+  justify-content: center;
+  flex-direction: column;
+  /* elements ek ke neeche ek */
+  display: flex;
+  align-items: center;
+  /* background: radial-gradient(closest-side, #ddd9d1, #616363); */
+  /* background: linear-gradient(135deg, #2c2c2c, #4b4b4b, #b1b1b1); */
+  background: radial-gradient(circle at center, #a7a7a7, #e7e1e1, #9c9898);
+
+
+
+
+
+
+
+
+}
+
+.quote1 a {
+
+  text-decoration: none;
+
+}
+
+.quote1 q {
+  color: black;
+  font-size: 27px;
+  font-style: italic;
+  font-weight: 900;
+  display: block;
+  margin-top: 10px;
+}
+
+.quote1 cite {
+  display: block;
+  text-align: right;
+  margin-right: 20px;
+  font-weight: 700;
+
+}
+
+.quote1 a:hover q {
+  color: rgba(0, 0, 0, 0.651);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 24px;
+
+
+}
+
+.quote1 a:hover img {
+  width: 200px;
+  
+  height: 200px;
+
+}
+
+.quote1 img {
+  width: 300px;
+  height: 300px;
+  /* margin-top: 20px; */
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgb(10, 10, 10);
+
+}
+
+.quote1 a:active img {
+
+  border-radius: 20%;
+
+}
+
+.quote1 a:active q {
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.quote2 {
+  width: 600px;
+  text-align: center;
+  display: block;
+  margin: 20px 0;
+  /* space between the two quotes */
+
+
+}
+
+.quote2 h1 {
+  text-transform: uppercase;
+  font-family: Lucida Calligraphy;
+  letter-spacing: 3px;
+  word-spacing: 4px;
+  font-weight: 900;
+}
+
+.quote2 a {
+
+  text-decoration: none;
+
+}
+
+.quote2 q {
+  color: black;
+  font-size: 26px;
+  font-style: italic;
+  font-weight: 900;
+  display: block;
+  margin-top: 10px;
+
+}
+
+.quote2 a:hover q {
+  color: rgba(0, 0, 0, 0.651);
+  font-weight: 400;
+  font-style: italic;
+  font-size: 24px;
+
+
+}
+
+.quote2 a:active q {
+  font-size: 18px;
+  font-weight: 700;
+  font-style: italic;
+}
+
+.quote2 cite {
+  display: block;
+  text-align: right;
+  margin-right: 20px;
+  font-weight: 700;
+
+}
+
+
+.quote2 img {
+  width: 300px;
+  height: 300px;
+  /* margin-top: 20px; */
+  border-radius: 50%;
+  box-shadow: 0 0 10px rgb(10, 10, 10);
+
+
+}
+
+.quote2 a:hover img {
+  width: 200px;
+  
+  height: 200px;
+
+}
+
+.quote2 a:active img {
+
+  border-radius: 20%;
+
+}
